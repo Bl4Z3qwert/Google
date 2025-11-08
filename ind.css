@@ -1,0 +1,217 @@
+.MainBody{
+    width: 100%;
+    height: 98vh;
+    background-color: #3f384c;
+}
+
+.Tags{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: flex-end;
+    align-self: right;
+    margin-top: 20p;
+}
+
+.Tags ul{
+    width: 30%;
+    height:auto;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.Tags i, .TagUsername{
+    width:35px;
+    height:35px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.Tags .TagUsername{
+    margin-right: 20px;
+}
+
+.Tags .TagUsername{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(102, 47, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.Tags ul li:nth-child(3):hover,.Tags ul li:nth-child(4):hover{
+    cursor: pointer;
+    text-decoration: underline;
+    background-color: #5e5470;
+    border-radius: 50%;
+    
+}
+
+
+.GoogleText{
+    width:70%;
+    height:30%;
+    background-color: #3f384c;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: end;
+}
+
+.GoogleText img{
+    width: 30%;
+    height: 50%;
+    margin-bottom: 20px;
+}
+
+.SearchBar{
+    width: 54%;
+    height:47px;
+    background-color:#3f384c;
+    margin: auto ;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.SearchIconWrapper, .CameraIconWrapper, .MicIconWrapper{
+    width:10%;
+    height:100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items:center ;
+    justify-content: center;    
+}
+
+.InputWrapper{
+    width:70%;
+    height:100%;
+    background-color:#3f384c ;
+    display: flex;
+    align-items: center;
+    justify-content:center
+}
+
+
+.InputWrapper input{
+    width: 100%;
+    height: 47px;
+    border: none;
+}
+
+.SearchIconWrapper{
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 50px;
+}
+
+.MicIconWrapper{
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;    
+}
+
+
+/* .SearchIconWrapper:hover, .CameraIconWrapper:hover, .MicIconWrapper:hover, .InputWrapper input:hover{
+    cursor: pointer;
+    background-color: rgb(221, 221, 221);
+} */
+
+.ShortcutWrapper{
+    width:800px;
+    height:auto;
+    background-color: #3f384c;
+    display: flex;
+    margin: auto;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .ShortcutWrapper div{
+    width: auto;
+    height: auto;
+    background-color: #3f384c;
+    border-radius: 3px;
+    margin-top: 20px;
+
+} */
+
+.ShortcutWrapper div .CircleWrapper{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    margin:  30px;
+
+}
+
+.ShortcutWrapper div .CircleWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ShortcutWrapper div .CircleWrapper .fa-twitch{
+    color: rgb(82, 4, 128);
+}
+
+.ShortcutWrapper div .CircleWrapper .fa-facebook-square{
+    color: rgb(31, 31, 146);
+}
+
+.ShortcutWrapper div .CircleWrapper .fa-youtube-play{
+    color: rgba(254, 0, 50)
+}
+
+.ShortcutWrapper div .CircleWrapper .fa-twitter{
+    color: rgb(17, 145, 219)
+}
+
+.ShortcutWrapper .wrap{
+    width: auto;
+    height:auto;
+    margin-top: 30px;
+    
+}
+
+.ShortcutWrapper .wrap:hover{
+    cursor: pointer;
+    background-color:#5e5470 ;
+    border-radius: 10px;
+}
+
+
+.Text p{
+    font-size: 1rem;
+    color: white;
+    text-align: center;
+    
+}
+
+.Customization{
+    height: auto;
+    width: 15%;
+    padding: 1px 0;
+    background-color: #004a77;
+    text-align: center;
+    border-radius: 50px;
+    position: absolute;
+    right: 2.5%;
+    bottom:5%;
+    color:#ffffff;
+}
+
+
+.Customization p{
+    font-size: 0.8rem;
+}
+
+.Customization p span{
+    margin-right: 5px;
+}
